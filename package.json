@@ -1,0 +1,43 @@
+{
+  "name": "react-vite-tailwind",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run build:client && npm run build:ssr && npm run prerender",
+    "build:client": "vite build --configLoader runner",
+    "build:ssr": "vite build --configLoader runner --ssr src/entry-server.tsx --outDir dist-ssr",
+    "prerender": "node scripts/prerender.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "preview:vite": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate-build.mjs",
+    "validate:preview": "node scripts/validate-preview.mjs",
+    "validate:sources": "node scripts/validate-public-sources.mjs",
+    "smoke:browser": "node scripts/browser-smoke.mjs",
+    "sync:redirects": "node scripts/sync-vercel-redirects.mjs",
+    "verify": "npm run typecheck && npm run build && npm run validate"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "clsx": "2.1.1",
+    "gsap": "^3.15.0",
+    "lucide-react": "^1.33.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "react-router-dom": "^7.18.2",
+    "tailwind-merge": "3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "agent-browser": "0.34.0",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  }
+}

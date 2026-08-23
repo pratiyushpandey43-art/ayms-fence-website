@@ -1,0 +1,518 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/aluminum-fence/",
+      "destination": "/fence-types/aluminum-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/wrought-iron-fence/",
+      "destination": "/fence-types/wrought-iron-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/chainlink-fence/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/barbed-fences/",
+      "destination": "/fence-types/barbed-wire-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/wooden-fence/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/metal-fence/",
+      "destination": "/fence-types/metal-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-fencing/",
+      "destination": "/services/commercial-fencing/",
+      "permanent": true
+    },
+    {
+      "source": "/residential-fencing/",
+      "destination": "/services/residential-fencing/",
+      "permanent": true
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/projects/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/2/",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/3/",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/4/",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-a-fence-contractor-in-houston/",
+      "destination": "/resources/fence-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/chain-link-vs-wood-privacy-fence-pros-cons-and-costs/",
+      "destination": "/compare/wood-vs-chain-link/",
+      "permanent": true
+    },
+    {
+      "source": "/the-benefits-and-costs-of-aluminum-fencing/",
+      "destination": "/fence-cost/",
+      "permanent": true
+    },
+    {
+      "source": "/top-tips-for-choosing-a-fence-supply-near-me/",
+      "destination": "/fence-supplies/",
+      "permanent": true
+    },
+    {
+      "source": "/chain-link-vs-cyclone-fence-key-differences-and-similarities/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-supply-near-me-how-to-find-the-best-local-options/",
+      "destination": "/fence-supplies/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-pickets-types-materials-and-installation-guide/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/why-wood-fence-is-the-best-choice-for-privacy-and-outdoor-beauty/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-install-a-chain-link-fence-step-by-step/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/advantages-of-cyclone-fencing-for-residential-and-commercial-use/",
+      "destination": "/services/commercial-fencing/",
+      "permanent": true
+    },
+    {
+      "source": "/why-ayms-fence-is-a-trusted-name-for-quality-fence-solutions/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-a-chain-link-fence-and-why-is-it-so-popular/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/everything-you-need-to-know-about-fences/",
+      "destination": "/resources/fence-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-the-best-fence-pickets-for-your-property/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/best-uses-of-chain-link-fence-for-security-and-privacy/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/where-to-buy-chain-link-and-fence-supplies-near-me/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/chain-link-fence-cost-guide-pricing-materials-and-installation/",
+      "destination": "/fence-cost/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-select-the-right-fence-supply-store-for-your-needs/",
+      "destination": "/fence-supplies/",
+      "permanent": true
+    },
+    {
+      "source": "/chain-link-fence-complete-guide-for-homeowners/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/chain-link-fence-vs-other-fence-types-which-one-is-better/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/cyclone-fence-explained-everything-you-need-to-know/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/top-fence-picket-options-for-strong-and-stylish-fencing/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/best-fence-pickets-for-residential-and-commercial-properties/",
+      "destination": "/services/commercial-fencing/",
+      "permanent": true
+    },
+    {
+      "source": "/best-cyclone-fencing-options-for-residential-and-commercial-properties/",
+      "destination": "/services/commercial-fencing/",
+      "permanent": true
+    },
+    {
+      "source": "/cyclone-fencing-services-affordable-and-durable-boundary-solutions/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/top-wood-fence-designs-to-boost-your-homes-curb-appeal/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/enhancing-security-with-chain-link-fencing/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/chainlink-fencing-vs-wood-which-is-better-for-your-home/",
+      "destination": "/compare/wood-vs-chain-link/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-the-right-fence-for-your-property/",
+      "destination": "/resources/fence-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/metal-fence-vs-wood-fence-for-durability-which-one-is-better-for-your-property/",
+      "destination": "/compare/",
+      "permanent": true
+    },
+    {
+      "source": "/signs-your-fence-needs-repair-a-comprehensive-guide-for-homeowners/",
+      "destination": "/services/fence-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/how-long-do-wood-fences-last-complete-guide/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/best-wood-fences-for-residential-properties/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/benefits-of-metal-fence-for-home-security-everything-you-need-to-know/",
+      "destination": "/resources/benefits-of-metal-fence-for-home-security/",
+      "permanent": true
+    },
+    {
+      "source": "/best-fence-types-for-backyard-privacy-a-complete-guide-for-homeowners/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-maintenance-tips-for-long-term-use/",
+      "destination": "/resources/fence-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-repair-guide-for-damaged-fences/",
+      "destination": "/services/fence-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/common-fence-installation-mistakes-to-avoid/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-installation-process-explained-step-by-step-2/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/can-a-fence-be-repaired-instead-of-replaced-a-complete-homeowners-guide/",
+      "destination": "/services/fence-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fence-repair-common-problems-and-how-to-fix-them/",
+      "destination": "/services/fence-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/metal-fence-installation-for-residential-homes-complete-guide/",
+      "destination": "/resources/metal-fence-installation-for-residential-homes/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fence-repair-most-common-problems-and-fixes-every-homeowner-should-know/",
+      "destination": "/services/fence-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fence-vs-metal-fence-which-one-should-you-choose-for-your-property/",
+      "destination": "/compare/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fence-installation-guide-for-homeowners/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-installation-process-explained-step-by-step/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/signs-you-need-fence-repair-before-it-becomes-a-bigger-problem/",
+      "destination": "/services/fence-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fence-vs-vinyl-fence-which-one-fits-your-home-better/",
+      "destination": "/compare/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fence-installation-pros-cons-and-maintenance-tips/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/when-small-fence-issues-turn-into-costly-repairs/",
+      "destination": "/fence-cost/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-prepare-your-yard-before-fence-installation/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-repair-vs-replacement-which-option-saves-more-money/",
+      "destination": "/fence-cost/",
+      "permanent": true
+    },
+    {
+      "source": "/how-long-does-a-fence-installation-take-timeline-explained/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/best-fence-options-for-backyard-privacy-and-safety/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/common-fence-installation-mistakes-homeowners-should-avoid/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/what-to-expect-during-a-professional-fence-installation/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/the-homeowners-guide-to-wood-fence-styles-from-classic-picket-to-modern-horizontal/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-the-right-fence-for-your-needs-privacy-security-curb-appeal-budget/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/5-signs-its-time-to-repair-or-replace-your-wood-fence-and-what-to-do-next/",
+      "destination": "/services/fence-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/beyond-the-backyard-creative-uses-for-fences-in-landscape-design/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-fence-installation-costs-a-transparent-breakdown-for-homeowners/",
+      "destination": "/fence-cost/",
+      "permanent": true
+    },
+    {
+      "source": "/fences-enhance-your-property-with-style-and-security/",
+      "destination": "/resources/fence-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/durable-commercial-fences-for-businesses/",
+      "destination": "/resources/durable-commercial-fences-for-businesses/",
+      "permanent": true
+    },
+    {
+      "source": "/enhance-your-property-security-with-commercial-fences/",
+      "destination": "/resources/enhance-property-security-with-commercial-fences/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-fences-for-every-home-ayms-fence/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/enhance-your-outdoor-space-with-durable-and-stylish-wood-fences/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-contractor-houston-quality-fencing-with-ayms-fence/",
+      "destination": "/service-areas/houston-tx/",
+      "permanent": true
+    },
+    {
+      "source": "/enhance-your-business-security-with-a-commercial-fence/",
+      "destination": "/services/commercial-fencing/",
+      "permanent": true
+    },
+    {
+      "source": "/backyard-fence-houston-experts-ayms-fence/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/fence-replacement-houston-strong-reliable-service/",
+      "destination": "/services/fence-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/professional-fence-installation-houston/",
+      "destination": "/service-areas/houston-tx/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-fences-for-secure-and-stylish-homes/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/wooden-fences-for-lasting-beauty-and-privacy/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/strong-and-stylish-iron-fence-for-every-property/",
+      "destination": "/resources/strong-and-stylish-iron-fence-for-every-property/",
+      "permanent": true
+    },
+    {
+      "source": "/chainlink-fence-for-strong-and-reliable-security/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/durable-fences-for-every-home-and-property/",
+      "destination": "/resources/fence-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-fences-for-a-more-peaceful-backyard/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/chainlink-fence-benefits-for-residential-spaces/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/wooden-fences-boost-curb-appeal-and-security/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-fences-the-perfect-blend-of-security-and-style/",
+      "destination": "/compare/best-fence-for-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/chainlink-fence-for-affordable-and-reliable-security/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/ayms-fences-deliver-style-strength-and-security/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-fence-solutions-for-business-security/",
+      "destination": "/resources/commercial-fence-solutions-for-business-security/",
+      "permanent": true
+    },
+    {
+      "source": "/wooden-fences-enhance-outdoor-spaces-with-style/",
+      "destination": "/fence-types/wood-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/iron-fence-options-for-durable-and-elegant-security/",
+      "destination": "/fence-types/wrought-iron-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/chainlink-fence-for-secure-boundaries/",
+      "destination": "/fence-types/chain-link-fence/",
+      "permanent": true
+    },
+    {
+      "source": "/ayms-fences-trusted-fence-installation-experts/",
+      "destination": "/services/fence-installation/",
+      "permanent": true
+    }
+  ]
+}
